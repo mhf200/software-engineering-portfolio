@@ -1,6 +1,6 @@
 # Software Engineering Portfolio
 
-**Jawad Fadlallah · Backend & Full-Stack Software Developer**
+**Mohammad Jawad Fadlallah · Backend & Full-Stack Software Developer**
 
 I build business applications with an emphasis on backend services, API integrations, data modeling, commerce workflows and maintainable user-facing products.
 
